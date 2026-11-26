@@ -1,0 +1,31 @@
+﻿Key,SourceString
+Mod.FormatVersion,2
+Mod.DisplayName,XpRateSandboxSettings
+Mod.Summary,Provide admins control over XP Rate Sliders
+Mod.Description,Adjust the experience gain for each of the game's skills.
+Sprinting.Type,Float
+Sprinting.Default,1.0
+Sprinting.Min,0.0
+Sprinting.Max,100.0
+Sprinting.Step,1
+Sprinting.Label,Sprinting
+Sprinting.Description,Sprinting XP Gain
+Sprinting.ApplyOn,Live
+Sprinting.Category,skills
+Strength.Type,Float
+Strength.Default,1.0
+Strength.Min,0.0
+Strength.Max,100.0
+Strength.Step,1
+Strength.Label,Strength
+Strength.Description,Strength XP Gain
+Strength.ApplyOn,Live
+Strength.Category,skills
+Throwing.Type,Float
+Throwing.Default,1.0
+Throwing.Min,0.0
+Throwing.Max,100.0
+Throwing.Step,1
+Throwing.Label,Throwing
+Throwing.Description,Throwing XP Gain
+Throwing.Category,skills

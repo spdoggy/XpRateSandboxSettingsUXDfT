@@ -7,7 +7,7 @@ Sprinting.Type,Float
 Sprinting.Default,1.0
 Sprinting.Min,0.0
 Sprinting.Max,100.0
-Sprinting.Step,1
+Sprinting.Step,0.1
 Sprinting.Label,Sprinting
 Sprinting.Description,Sprinting XP Gain
 Sprinting.ApplyOn,Live
@@ -16,7 +16,7 @@ Strength.Type,Float
 Strength.Default,1.0
 Strength.Min,0.0
 Strength.Max,100.0
-Strength.Step,1
+Strength.Step,0.1
 Strength.Label,Strength
 Strength.Description,Strength XP Gain
 Strength.ApplyOn,Live
@@ -25,16 +25,25 @@ Throwing.Type,Float
 Throwing.Default,1.0
 Throwing.Min,0.0
 Throwing.Max,100.0
-Throwing.Step,1
+Throwing.Step,0.1
 Throwing.Label,Throwing
 Throwing.Description,Throwing XP Gain
 Throwing.ApplyOn,Live
 Throwing.Category,skills
+Sneaking.Type,Float
+Sneaking.Default,1.0
+Sneaking.Min,0.0
+Sneaking.Max,100.0
+Sneaking.Step,0.1
+Sneaking.Label,Sneaking
+Sneaking.Description,Sneaking XP Gain
+Sneaking.ApplyOn,Live
+Sneaking.Category,skills
 BluntMelee.Type,Float
 BluntMelee.Default,1.0
 BluntMelee.Min,0.0
 BluntMelee.Max,100.0
-BluntMelee.Step,1
+BluntMelee.Step,0.1
 BluntMelee.Label,BluntMelee
 BluntMelee.Description,BluntMelee XP Gain
 BluntMelee.ApplyOn,Live
@@ -43,7 +52,7 @@ SharpMelee.Type,Float
 SharpMelee.Default,1.0
 SharpMelee.Min,0.0
 SharpMelee.Max,100.0
-SharpMelee.Step,1
+SharpMelee.Step,0.1
 SharpMelee.Label,SharpMelee
 SharpMelee.Description,SharpMelee XP Gain
 SharpMelee.ApplyOn,Live
@@ -52,7 +61,7 @@ Accuracy.Type,Float
 Accuracy.Default,1.0
 Accuracy.Min,0.0
 Accuracy.Max,100.0
-Accuracy.Step,1
+Accuracy.Step,0.1
 Accuracy.Label,Accuracy
 Accuracy.Description,Accuracy XP Gain
 Accuracy.ApplyOn,Live
@@ -61,7 +70,7 @@ Reloading.Type,Float
 Reloading.Default,1.0
 Reloading.Min,0.0
 Reloading.Max,100.0
-Reloading.Step,1
+Reloading.Step,0.1
 Reloading.Label,Reloading
 Reloading.Description,Reloading XP Gain
 Reloading.ApplyOn,Live
@@ -70,7 +79,7 @@ Fortitude.Type,Float
 Fortitude.Default,1.0
 Fortitude.Min,0.0
 Fortitude.Max,100.0
-Fortitude.Step,1
+Fortitude.Step,0.1
 Fortitude.Label,Fortitude
 Fortitude.Description,Fortitude XP Gain
 Fortitude.ApplyOn,Live
@@ -79,7 +88,7 @@ Crafting.Type,Float
 Crafting.Default,1.0
 Crafting.Min,0.0
 Crafting.Max,100.0
-Crafting.Step,1
+Crafting.Step,0.1
 Crafting.Label,Crafting
 Crafting.Description,Crafting XP Gain
 Crafting.ApplyOn,Live
@@ -88,7 +97,7 @@ Construction.Type,Float
 Construction.Default,1.0
 Construction.Min,0.0
 Construction.Max,100.0
-Construction.Step,1
+Construction.Step,0.1
 Construction.Label,Construction
 Construction.Description,Construction XP Gain
 Construction.ApplyOn,Live
@@ -97,7 +106,7 @@ FirstAid.Type,Float
 FirstAid.Default,1.0
 FirstAid.Min,0.0
 FirstAid.Max,100.0
-FirstAid.Step,1
+FirstAid.Step,0.1
 FirstAid.Label,FirstAid
 FirstAid.Description,FirstAid XP Gain
 FirstAid.ApplyOn,Live
@@ -106,7 +115,7 @@ Cooking.Type,Float
 Cooking.Default,1.0
 Cooking.Min,0.0
 Cooking.Max,100.0
-Cooking.Step,1
+Cooking.Step,0.1
 Cooking.Label,Cooking
 Cooking.Description,Cooking XP Gain
 Cooking.ApplyOn,Live
@@ -115,7 +124,7 @@ Agriculture.Type,Float
 Agriculture.Default,1.0
 Agriculture.Min,0.0
 Agriculture.Max,100.0
-Agriculture.Step,1
+Agriculture.Step,0.1
 Agriculture.Label,Agriculture
 Agriculture.Description,Agriculture XP Gain
 Agriculture.ApplyOn,Live
@@ -124,7 +133,7 @@ Fishing.Type,Float
 Fishing.Default,1.0
 Fishing.Min,0.0
 Fishing.Max,100.0
-Fishing.Step,1
+Fishing.Step,0.1
 Fishing.Label,Fishing
 Fishing.Description,Fishing XP Gain
 Fishing.ApplyOn,Live
